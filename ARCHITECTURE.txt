@@ -1,0 +1,2 @@
+Real-World Domain Architecture (Smart City Energy Grid & Meter Data Management Platform):
+  backend1_java + backend2_javascript -> frontend_python

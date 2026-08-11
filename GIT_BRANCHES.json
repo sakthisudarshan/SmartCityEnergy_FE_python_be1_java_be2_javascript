@@ -1,0 +1,22 @@
+{
+  "repository_name": "SmartCityEnergy_FE_python_be1_java_be2_javascript",
+  "default_baseline_branch": "FE_python312_BE1_java21_BE2_nodejs22",
+  "total_version_branches": 675,
+  "baseline_versions": {
+    "frontend": "python (3.12)",
+    "backend1": "java (21)",
+    "backend2": "javascript (22.0.0)"
+  },
+  "sample_version_branches": [
+    "FE_python26_BE1_java8_BE2_javascript1200",
+    "FE_python26_BE1_java8_BE2_javascript1400",
+    "FE_python26_BE1_java8_BE2_javascript1600",
+    "FE_python26_BE1_java8_BE2_javascript1800",
+    "FE_python26_BE1_java8_BE2_javascript2000",
+    "FE_python26_BE1_java8_BE2_javascript2100",
+    "FE_python26_BE1_java8_BE2_javascript2200",
+    "FE_python26_BE1_java8_BE2_javascript2400",
+    "FE_python26_BE1_java8_BE2_javascript2600",
+    "FE_python26_BE1_java11_BE2_javascript1200"
+  ]
+}
